@@ -64,6 +64,8 @@ class YoloMatcher(object):
 
                     # 标记正样本处的bbox标签
                     gt_bboxes[batch_index, grid_y, grid_x] = np.array([x1, y1, x2, y2])
+                else:
+                    print("unmatch grid", grid_x, grid_y, "fmp", fmp_w, fmp_h)
 
         # 将标签数据的shape从 [B, H, W, C] 的形式reshape成 [B, M, C] ，其中M = HW，以便后续的处理
         gt_objectness = gt_objectness.reshape(bs, -1, 1)

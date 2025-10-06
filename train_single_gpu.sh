@@ -1,9 +1,9 @@
 # -------------------------- Train on Single-GPU --------------------------
 python train.py \
         --cuda \
-        -d coco \
-        --root /data/datasets/ \
-        -m yolox_s \
+        -d voc \
+        --root E:/machineLearn/data/ \
+        -m yolov1 \
         -bs 8 \
         -size 640 \
         --wp_epoch 3 \

@@ -304,7 +304,7 @@ class Yolov8Trainer(object):
                     log += '[{}: {:.2f}]'.format(k, loss_dict_reduced[k])
                 # 打印一些其他信息，比如当前迭代的耗时和图像尺寸
                 log += '[time: {:.2f}]'.format(t1 - t0)
-                log += '[size: {}]'.format(img_size)
+                log += '[size: {}] [fmp: {}*{}]'.format(img_size, outputs['fmp_size'][0], outputs['fmp_size'][1])
 
                 print(log, flush=True)
                 

@@ -111,7 +111,9 @@ class VOCDetection(data.Dataset):
         self.load_cache = load_cache
         for (year, name) in image_sets:
             rootpath = osp.join(self.root, 'VOC' + year)
-            for line in open(osp.join(rootpath, 'ImageSets', 'Main', name + '.txt')):
+            filepath = osp.join(rootpath, 'ImageSets', 'Main', name + '.txt')
+            print('filepath = ', filepath)
+            for line in open(filepath):
                 self.ids.append((rootpath, line.strip()))
 
         # augmentation

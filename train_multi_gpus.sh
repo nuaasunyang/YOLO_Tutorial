@@ -2,8 +2,8 @@
 python -m torch.distributed.run --nproc_per_node=8 train.py \
                                                     --cuda \
                                                     -dist \
-                                                    -d coco \
-                                                    --root /data/datasets/ \
+                                                    -d voc \
+                                                    --root E:/machineLearn/data/ \
                                                     -m rtcdet_n \
                                                     -bs 64 \
                                                     -size 640 \
